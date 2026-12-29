@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TermOS — A Real Terminal in Your Browser</title><meta name="description" content="A full virtual terminal: 44 commands, persistent filesystem, pipes, redirection, tab completion, 5 themes, neon Matrix rain — and Snake you can play inside the shell. 100% offline, zero libraries.">
+<meta property="og:title" content="TermOS — by Ilyas Arete"><meta property="og:image" content="https://iliyasarete.github.io/TermOS/assets/og-image.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://iliyasarete.github.io/TermOS/assets/og-image.png">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>💻</text></svg>"></head>
+<body data-theme="aurora">
+<div class="window" id="window">
+ <div class="topbar">
+  <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="title" id="winTitle">iliyasarete@termos: ~ — tsh 1.0</div>
+  <div class="clock" id="clock">--:--</div>
+ </div>
+ <div class="screen" id="screen">
+  <div id="output" class="output"></div>
+  <div class="prompt-line" id="promptLine">
+   <span class="ps1"><span class="u" id="pUser">iliyasarete</span><span class="d">@</span><span class="h">termos</span><span class="d">:</span><span class="p" id="promptPath">~</span><span class="d">$ </span></span>
+   <input id="cmdInput" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command input" />
+  </div>
+ </div>
+ <div class="game-wrap" id="gameWrap">
+  <div class="game-inner">
+   <div class="game-head"><span id="gameTitle">SNAKE</span><span id="gameScore">score 0</span><span class="game-help">WASD / arrows move · Q quit</span></div>
+   <pre id="gameGrid" class="game-grid"></pre>
+   <div id="gameMsg" class="game-msg"></div>
+  </div>
+ </div>
+ <div class="statusbar">
+  <span id="statusLeft">theme: aurora · 44 commands · /dev/localStorage mounted</span>
+  <span class="sb-right">Tab complete · ↑↓ history · Ctrl+L clear</span>
+ </div>
+</div>
+<canvas id="matrixCanvas"></canvas>
+<script src="script.js"></script>
+</body></html>
